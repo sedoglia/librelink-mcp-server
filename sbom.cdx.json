@@ -9,13 +9,13 @@
         {
           "type": "application",
           "name": "npm",
-          "version": "11.6.4"
+          "version": "11.19.1"
         },
         {
           "type": "library",
           "name": "cyclonedx-library",
           "group": "@cyclonedx",
-          "version": "10.3.0",
+          "version": "10.5.1",
           "author": "Jan Kowalleck",
           "description": "Core functionality of CycloneDX for JavaScript (Node.js or WebBrowser).",
           "licenses": [
@@ -987,8 +987,8 @@
     {
       "type": "library",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "bom-ref": "librelink-mcp-server@1.6.2|cross-spawn@7.0.6",
+      "version": "7.1.2",
+      "bom-ref": "librelink-mcp-server@1.6.2|cross-spawn@7.1.2",
       "licenses": [
         {
           "license": {
@@ -997,15 +997,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz",
+          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+              "content": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5160,7 +5160,7 @@
         "librelink-mcp-server@1.6.2|ajv@8.18.0",
         "librelink-mcp-server@1.6.2|content-type@1.0.5",
         "librelink-mcp-server@1.6.2|cors@2.8.5",
-        "librelink-mcp-server@1.6.2|cross-spawn@7.0.6",
+        "librelink-mcp-server@1.6.2|cross-spawn@7.1.2",
         "librelink-mcp-server@1.6.2|eventsource-parser@3.0.6",
         "librelink-mcp-server@1.6.2|eventsource@3.0.7",
         "librelink-mcp-server@1.6.2|express-rate-limit@8.5.1",
@@ -5304,7 +5304,7 @@
       ]
     },
     {
-      "ref": "librelink-mcp-server@1.6.2|cross-spawn@7.0.6",
+      "ref": "librelink-mcp-server@1.6.2|cross-spawn@7.1.2",
       "dependsOn": [
         "librelink-mcp-server@1.6.2|path-key@3.1.1",
         "librelink-mcp-server@1.6.2|shebang-command@2.0.0",
